@@ -1,0 +1,1254 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妺被藻_妺被藻视频作品与创作指南_妺被藻短剧与幕后花絮</title>
+<meta name="description" content="妺被藻是一个以短剧与生活短片为主的视频创作品牌，这里汇总妺被藻的代表作品、最新更新、幕后花絮与创作方法，适合想系统了解其作品风格与追更节奏的观众。">
+<meta name="keywords" content="短剧创作,生活短片,幕后花絮,视频作品集,追更指南">
+<style>
+:root{
+  --ink:#1c1f2a;
+  --ink-2:#3d4356;
+  --ink-3:#6b7285;
+  --line:#e3e6ef;
+  --line-2:#d2d7e4;
+  --bg:#f6f7fb;
+  --panel:#ffffff;
+  --brand:#3a4bd6;
+  --brand-2:#5a6bf0;
+  --brand-soft:#eef0ff;
+  --accent:#e8534f;
+  --accent-soft:#fdecec;
+  --gold:#b8862b;
+  --gold-soft:#fbf3e2;
+  --teal:#178f7d;
+  --teal-soft:#e6f6f3;
+  --r-s:6px;
+  --r-m:10px;
+  --r-l:16px;
+  --sh-s:0 1px 2px rgba(28,31,42,.06);
+  --sh-m:0 4px 16px rgba(28,31,42,.08);
+  --sh-l:0 12px 32px rgba(28,31,42,.12);
+  --head-h:64px;
+  --ann-h:40px;
+  --stick:calc(var(--head-h) + var(--ann-h));
+  --maxw:1340px;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Songti SC","Source Han Serif SC","Noto Serif SC",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--bg);
+  font-size:15px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 .8em}
+ul,ol{margin:0 0 .8em;padding-left:1.2em}
+li{margin-bottom:.35em}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* ---------- 吸顶公告条 ---------- */
+.annbar{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  background:linear-gradient(90deg,#232a45,#3a4bd6 60%,#5a6bf0);
+  color:#fff;
+  display:flex;align-items:center;
+  font-size:13px;
+  overflow:hidden;
+}
+.annbar .wrap{
+  max-width:var(--maxw);margin:0 auto;width:100%;
+  padding:0 20px;display:flex;align-items:center;gap:12px;
+}
+.annbar .tag{
+  flex:none;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);
+  padding:1px 8px;border-radius:99px;font-size:11px;letter-spacing:.06em;
+}
+.annbar .ticker{
+  flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  color:#eaeeff;
+}
+.annbar .ticker b{color:#fff;font-weight:600}
+.annbar .ann-link{flex:none;color:#fff;font-size:12px;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:1px}
+.annbar .ann-link:hover{color:#ffd9a8;border-color:#ffd9a8}
+
+/* ---------- 页头 ---------- */
+.header{
+  position:sticky;top:var(--ann-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header .wrap{
+  max-width:var(--maxw);margin:0 auto;height:100%;
+  padding:0 20px;display:flex;align-items:center;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand .mark{width:34px;height:34px;flex:none}
+.brand .name{font-size:19px;font-weight:800;letter-spacing:.04em}
+.brand .name small{display:block;font-size:9px;letter-spacing:.22em;color:var(--ink-3);font-weight:600;line-height:1}
+.nav{display:flex;align-items:center;gap:2px;flex:1;min-width:0;overflow:hidden}
+.nav a{
+  padding:6px 10px;border-radius:var(--r-s);font-size:14px;color:var(--ink-2);
+  white-space:nowrap;transition:.15s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search{
+  display:flex;align-items:center;gap:0;
+  border:1px solid var(--line-2);border-radius:99px;background:#fff;
+  padding:0 4px 0 12px;height:34px;transition:.15s;
+}
+.search:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(90,107,240,.15)}
+.search svg{width:15px;height:15px;color:var(--ink-3);flex:none}
+.search input{
+  border:0;outline:0;background:transparent;font-size:13px;width:132px;
+  padding:0 8px;color:var(--ink);font-family:inherit;
+}
+.search input::placeholder{color:#9aa1b4}
+.search button{
+  border:0;background:var(--brand);color:#fff;font-size:12px;
+  height:26px;padding:0 12px;border-radius:99px;cursor:pointer;
+}
+.search button:hover{background:var(--brand-2)}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);
+  height:34px;padding:0 14px;border-radius:99px;font-size:13px;cursor:pointer;transition:.15s;
+}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand)}
+.menu-btn{display:none;border:1px solid var(--line-2);background:#fff;border-radius:var(--r-s);width:36px;height:34px;align-items:center;justify-content:center;cursor:pointer}
+.menu-btn svg{width:18px;height:18px;color:var(--ink-2)}
+
+/* ---------- 容器 ---------- */
+.container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+section[id],div[id].anchor{scroll-margin-top:calc(var(--stick) + 14px)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(1100px 420px at 12% -10%,#e9ecff 0%,transparent 62%),
+    radial-gradient(900px 380px at 92% 0%,#fff1ee 0%,transparent 58%),
+    linear-gradient(180deg,#fbfbff,#f6f7fb 78%);
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero .container{
+  display:grid;grid-template-columns:1fr 420px;gap:44px;align-items:center;
+  padding-top:46px;padding-bottom:46px;
+}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.14em;color:var(--brand);
+  background:var(--brand-soft);border:1px solid #dbe0ff;
+  padding:4px 12px;border-radius:99px;font-weight:600;margin-bottom:16px;
+}
+.hero-copy .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--brand);display:block}
+h1{
+  font-size:clamp(34px,4.6vw,54px);
+  letter-spacing:.02em;line-height:1.1;margin-bottom:14px;
+  font-family:var(--serif);
+}
+h1 .dot{color:var(--accent)}
+.hero-sub{
+  font-size:16px;color:var(--ink-2);max-width:560px;margin-bottom:22px;
+}
+.hero-sub b{color:var(--ink);font-weight:700}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--brand);color:#fff;font-size:14px;font-weight:600;
+  height:44px;padding:0 22px;border-radius:99px;border:0;cursor:pointer;
+  box-shadow:0 6px 18px rgba(58,75,214,.28);transition:.18s;
+}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-1px)}
+.btn-primary svg{width:16px;height:16px}
+.btn-line{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;color:var(--ink);font-size:14px;font-weight:600;
+  height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--line-2);cursor:pointer;transition:.18s;
+}
+.btn-line:hover{border-color:var(--brand-2);color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px}
+.hero-stats div span{display:block;font-size:22px;font-weight:800;color:var(--ink);line-height:1.2}
+.hero-stats div em{font-style:normal;font-size:12px;color:var(--ink-3);letter-spacing:.04em}
+
+/* 首屏视觉：原创 SVG 组合 */
+.hero-visual{position:relative;height:400px}
+.hero-visual .frame{
+  position:absolute;inset:0;
+  border-radius:22px;overflow:hidden;
+  background:linear-gradient(150deg,#2a3160,#3a4bd6 55%,#7180ff);
+  box-shadow:var(--sh-l);
+}
+.hero-visual .frame svg{width:100%;height:100%;display:block}
+.hero-visual .float-card{
+  position:absolute;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--sh-m);padding:10px 13px;
+  font-size:12px;color:var(--ink-2);line-height:1.5;
+}
+.hero-visual .fc1{left:-16px;top:34px}
+.hero-visual .fc2{right:-14px;bottom:48px}
+.hero-visual .fc3{left:26px;bottom:-14px}
+.hero-visual .float-card b{display:block;color:var(--ink);font-size:13px}
+.hero-visual .float-card .mini{font-size:11px;color:var(--ink-3)}
+.hero-visual .float-card .pill{display:inline-block;background:var(--teal-soft);color:var(--teal);font-size:10px;padding:1px 7px;border-radius:99px;margin-top:4px;font-weight:600}
+
+/* ---------- 主体三栏 ---------- */
+.layout{
+  display:grid;
+  grid-template-columns:176px minmax(0,1fr) 250px;
+  gap:26px;
+  padding:32px 0 10px;
+  align-items:start;
+}
+.chan{
+  position:sticky;top:calc(var(--stick) + 16px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);
+  padding:14px 10px;box-shadow:var(--sh-s);
+}
+.chan h2{
+  font-size:11px;letter-spacing:.18em;color:var(--ink-3);font-weight:700;
+  padding:0 8px;margin-bottom:10px;
+}
+.chan ul{list-style:none;margin:0;padding:0}
+.chan li{margin-bottom:1px}
+.chan a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 8px;border-radius:var(--r-s);font-size:13.5px;color:var(--ink-2);transition:.14s;
+}
+.chan a:hover{background:var(--brand-soft);color:var(--brand)}
+.chan a .n{font-size:10.5px;color:#a3aab9;font-weight:600}
+.chan .chan-foot{
+  margin-top:12px;padding:10px 8px 2px;border-top:1px dashed var(--line);
+  font-size:11.5px;color:var(--ink-3);line-height:1.6;
+}
+
+.main{min-width:0}
+.side{position:sticky;top:calc(var(--stick) + 16px);display:flex;flex-direction:column;gap:18px}
+
+/* ---------- 通用板块 ---------- */
+.block{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l);
+  padding:24px 26px;margin-bottom:22px;box-shadow:var(--sh-s);
+}
+.block > *:last-child{margin-bottom:0}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.block-head h2{
+  font-size:20px;letter-spacing:.01em;position:relative;padding-left:13px;
+}
+.block-head h2::before{
+  content:"";position:absolute;left:0;top:4px;bottom:4px;width:4px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));
+}
+.block-head .lead{font-size:12.5px;color:var(--ink-3);flex:1;min-width:180px}
+.block-head .more{font-size:12.5px;color:var(--brand);font-weight:600;white-space:nowrap}
+.block-head .more:hover{text-decoration:underline}
+.prose{font-size:15px;color:var(--ink-2);max-width:74ch}
+.prose b,.prose strong{color:var(--ink)}
+.kw{color:var(--brand);font-weight:600}
+
+/* 概览块带侧图 */
+.overview-grid{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:24px;align-items:start}
+.overview-grid figure{margin:0}
+.overview-grid img{border-radius:var(--r-m);border:1px solid var(--line);width:100%;height:auto}
+.overview-grid figcaption{font-size:11.5px;color:var(--ink-3);margin-top:8px;line-height:1.5}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:.18s;
+}
+.card:hover{border-color:#c9d0f2;box-shadow:var(--sh-m);transform:translateY(-2px)}
+.card .thumb{position:relative;background:#eef0f7}
+.card .thumb img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.card .type{
+  position:absolute;left:8px;top:8px;background:rgba(28,31,42,.78);color:#fff;
+  font-size:10.5px;padding:2px 8px;border-radius:99px;backdrop-filter:blur(4px);
+}
+.card .body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:14.5px;line-height:1.45}
+.card .desc{font-size:12.5px;color:var(--ink-3);line-height:1.62;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags a,.tags span{
+  font-size:10.5px;color:var(--ink-2);background:#f2f4fa;border:1px solid #e6eaf5;
+  padding:1px 7px;border-radius:99px;white-space:nowrap;
+}
+.tags a:hover{background:var(--brand-soft);color:var(--brand);border-color:#d5dbff}
+.card .meta{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:8px}
+.card .meta .heat{color:var(--accent);font-weight:700}
+.card .meta .score{color:var(--gold);font-weight:700}
+
+/* 最新更新列表 */
+.updates{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.updates li{
+  display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);
+  align-items:flex-start;
+}
+.updates li .time{
+  flex:none;font-size:11px;color:var(--brand);background:var(--brand-soft);
+  border-radius:var(--r-s);padding:2px 7px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px;
+}
+.updates li .txt{font-size:13px;color:var(--ink-2);line-height:1.55}
+.updates li .txt b{color:var(--ink);font-weight:700}
+.updates li .txt em{font-style:normal;color:var(--ink-3);font-size:11.5px;display:block;margin-top:1px}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  border:1px solid var(--line);border-radius:var(--r-m);padding:14px 14px 12px;background:#fcfcff;
+  display:flex;flex-direction:column;gap:6px;transition:.16s;
+}
+.cat:hover{border-color:#c9d0f2;background:#fff;box-shadow:var(--sh-s);transform:translateY(-1px)}
+.cat .ico{width:26px;height:26px;color:var(--brand)}
+.cat b{font-size:14px;color:var(--ink)}
+.cat span{font-size:11.5px;color:var(--ink-3);line-height:1.5}
+.cat em{font-style:normal;font-size:10.5px;color:var(--brand);font-weight:700}
+
+/* 深度解析 */
+.deep h3{font-size:16px;margin:20px 0 8px;color:var(--ink);padding-left:10px;border-left:3px solid var(--accent)}
+.deep h3:first-of-type{margin-top:4px}
+.deep p,.deep li{font-size:14.5px;color:var(--ink-2)}
+.compare{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 6px;
+}
+.compare .col{
+  border:1px solid var(--line);border-radius:var(--r-m);padding:14px 16px;background:#fcfcff;
+}
+.compare .col h4{font-size:13px;margin-bottom:6px;color:var(--brand)}
+.compare .col.alt h4{color:var(--teal)}
+.compare .col ul{margin:0;padding-left:1.1em;font-size:13px;color:var(--ink-2)}
+.compare .col li{margin-bottom:4px}
+
+/* 消费路径 步骤 */
+.steps{list-style:none;margin:0;padding:0;counter-reset:st}
+.steps li{
+  position:relative;padding:0 0 18px 46px;counter-increment:st;
+  border-left:2px dashed #dfe3f0;margin-left:15px;
+}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0}
+.steps li::before{
+  content:counter(st);position:absolute;left:-16px;top:-2px;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 0 4px #fff;
+}
+.steps b{display:block;font-size:14px;color:var(--ink);margin-bottom:2px}
+.steps span{font-size:13px;color:var(--ink-3);line-height:1.6}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line);border-radius:var(--r-m);margin-bottom:10px;background:#fcfcff;
+  overflow:hidden;
+}
+.faq details[open]{background:#fff;border-color:#cdd4f6;box-shadow:var(--sh-s)}
+.faq summary{
+  cursor:pointer;padding:12px 16px 12px 40px;font-size:14px;font-weight:600;color:var(--ink);
+  list-style:none;position:relative;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";position:absolute;left:15px;top:11px;font-size:16px;font-weight:700;color:var(--brand);
+  width:16px;text-align:center;transition:.2s;
+}
+.faq details[open] summary::before{content:"−";color:var(--accent)}
+.faq .ans{padding:0 16px 14px 40px;font-size:13.5px;color:var(--ink-2);line-height:1.72}
+.faq .ans b{color:var(--ink)}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  border:1px solid var(--line);border-radius:var(--r-m);padding:12px 14px;background:#fcfcff;
+}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{
+  width:26px;height:26px;border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#fff;
+}
+.cmt .who b{font-size:12.5px;color:var(--ink)}
+.cmt .who em{font-style:normal;font-size:10.5px;color:var(--ink-3);margin-left:auto}
+.cmt p{font-size:13px;color:var(--ink-2);margin:0;line-height:1.65}
+.cmt .ref{font-size:10.5px;color:var(--brand);background:var(--brand-soft);padding:1px 7px;border-radius:99px;margin-top:7px;display:inline-block}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.news article{
+  display:flex;gap:12px;border:1px solid var(--line);border-radius:var(--r-m);
+  padding:10px;background:#fff;transition:.16s;
+}
+.news article:hover{border-color:#cdd4f6;box-shadow:var(--sh-s)}
+.news img{width:88px;height:66px;object-fit:cover;border-radius:var(--r-s);flex:none}
+.news .nbody{min-width:0}
+.news h3{font-size:13.5px;line-height:1.45;margin-bottom:3px}
+.news .date{font-size:10.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.news .sum{font-size:11.5px;color:var(--ink-3);line-height:1.55;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* 相关推荐 标签索引 */
+.reco{display:flex;flex-wrap:wrap;gap:9px}
+.reco a{
+  font-size:13px;color:var(--ink-2);border:1px solid var(--line-2);border-radius:99px;
+  padding:6px 14px;background:#fff;transition:.16s;display:inline-flex;align-items:center;gap:6px;
+}
+.reco a:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.reco a i{font-style:normal;font-size:10.5px;color:var(--ink-3)}
+.reco a:hover i{color:rgba(255,255,255,.75)}
+
+/* 榜单 */
+.rank{list-style:none;margin:0;padding:0}
+.rank li{
+  display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);
+}
+.rank li:last-child{border-bottom:0}
+.rank .no{
+  flex:none;width:24px;height:24px;border-radius:7px;background:#f1f3fa;color:var(--ink-3);
+  font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;
+}
+.rank li:nth-child(1) .no{background:#ffe9e8;color:#e8534f}
+.rank li:nth-child(2) .no{background:#fff2dc;color:#b8862b}
+.rank li:nth-child(3) .no{background:#e6f6f3;color:#178f7d}
+.rank .rt{flex:1;min-width:0}
+.rank .rt b{display:block;font-size:13.5px;color:var(--ink)}
+.rank .rt span{font-size:11px;color:var(--ink-3)}
+.rank .bar{flex:none;width:74px;height:5px;border-radius:99px;background:#eef0f7;overflow:hidden}
+.rank .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+
+/* 侧栏 */
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);
+  padding:16px 16px 14px;box-shadow:var(--sh-s);
+}
+.side-card h3{
+  font-size:13px;letter-spacing:.06em;color:var(--ink);margin-bottom:10px;
+  display:flex;align-items:center;gap:7px;
+}
+.side-card h3::before{content:"";width:4px;height:13px;border-radius:2px;background:var(--accent)}
+.side-list{list-style:none;margin:0;padding:0}
+.side-list li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px;line-height:1.55}
+.side-list li:last-child{border-bottom:0;padding-bottom:0}
+.side-list li a{display:block;color:var(--ink-2)}
+.side-list li a:hover{color:var(--brand)}
+.side-list .t{font-size:10.5px;color:var(--ink-3);margin-left:6px}
+.side-note{font-size:11.5px;color:var(--ink-3);line-height:1.65}
+.side-cta{
+  background:linear-gradient(150deg,#2a3160,#3a4bd6);color:#fff;border:0;
+}
+.side-cta h3{color:#fff}
+.side-cta h3::before{background:#ffc93c}
+.side-cta p{font-size:12px;color:#d8ddff;line-height:1.65;margin-bottom:10px}
+.side-cta .btn-line{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.32);color:#fff;font-size:12.5px;height:36px;padding:0 16px}
+.side-cta .btn-line:hover{background:rgba(255,255,255,.22);color:#fff}
+.side-tags{display:flex;flex-wrap:wrap;gap:6px}
+.side-tags a{font-size:11.5px;padding:3px 9px;border-radius:99px;background:#f2f4fa;color:var(--ink-2);border:1px solid #e6eaf5}
+.side-tags a:hover{background:var(--brand-soft);color:var(--brand)}
+
+/* 搜索无结果 */
+.noresult{
+  display:none;padding:18px;border:1px dashed var(--line-2);border-radius:var(--r-m);
+  color:var(--ink-3);font-size:13.5px;background:#fbfbff;text-align:center;
+}
+.noresult.on{display:block}
+
+/* ---------- 页尾 ---------- */
+.footer{
+  margin-top:36px;background:#1c2033;color:#c3c9dd;font-size:13px;
+}
+.footer .container{padding-top:36px;padding-bottom:26px}
+.foot-top{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:30px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-brand .brand .name{color:#fff}
+.foot-brand .brand .name small{color:#8b93b0}
+.foot-brand p{margin-top:12px;font-size:12.5px;line-height:1.75;color:#a3abcb;max-width:34ch}
+.foot-col h4{font-size:12px;letter-spacing:.1em;color:#fff;margin-bottom:10px}
+.foot-col ul{list-style:none;margin:0;padding:0}
+.foot-col li{margin-bottom:7px}
+.foot-col a{color:#a3abcb;font-size:12.5px}
+.foot-col a:hover{color:#fff}
+.foot-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:18px;font-size:11.5px;color:#8b93b0;line-height:1.8}
+.foot-bottom .legal{max-width:74ch}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1180px){
+  .layout{grid-template-columns:160px minmax(0,1fr) 224px;gap:20px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero .container{grid-template-columns:1fr 340px;gap:30px}
+  .hero-visual{height:340px}
+}
+@media (max-width:1024px){
+  .nav{display:none}
+  .menu-btn{display:flex}
+  .nav.open{
+    display:flex;position:absolute;top:var(--head-h);left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 20px;flex-wrap:wrap;
+    box-shadow:var(--sh-m);z-index:56;
+  }
+  .layout{grid-template-columns:minmax(0,1fr) 260px}
+  .chan{
+    position:static;grid-column:1/-1;display:flex;gap:8px;align-items:center;
+    padding:10px 12px;overflow-x:auto;
+  }
+  .chan h2{display:none}
+  .chan ul{display:flex;gap:4px}
+  .chan a{padding:5px 10px;white-space:nowrap}
+  .chan a .n{display:none}
+  .chan .chan-foot{display:none}
+  .hero .container{grid-template-columns:1fr;gap:26px}
+  .hero-visual{height:300px;max-width:480px}
+  .overview-grid{grid-template-columns:1fr}
+  .overview-grid figure{order:-1}
+  .overview-grid img{aspect-ratio:16/7;height:auto;object-fit:cover}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--head-h:58px;--ann-h:38px}
+  .annbar .ticker{font-size:12px}
+  .annbar .ann-link{display:none}
+  .header .wrap{padding:0 14px;gap:10px}
+  .container{padding:0 14px}
+  .search input{width:96px}
+  .search button{padding:0 9px}
+  .btn-ghost{display:none}
+  .layout{grid-template-columns:minmax(0,1fr);gap:0;padding-top:20px}
+  .chan{grid-column:auto;margin-bottom:16px}
+  .side{position:static;flex-direction:column;margin-top:6px}
+  .block{padding:18px 16px;border-radius:var(--r-m);margin-bottom:16px}
+  .block-head h2{font-size:17.5px}
+  .card-grid{grid-template-columns:1fr}
+  .updates{grid-template-columns:1fr;gap:0}
+  .comments{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .compare{grid-template-columns:1fr}
+  .hero .container{padding-top:26px;padding-bottom:30px}
+  .hero-visual{height:250px}
+  .hero-visual .fc1{left:-6px;top:20px}
+  .hero-visual .fc2{right:-4px;bottom:30px}
+  .hero-visual .fc3{display:none}
+  .hero-stats{gap:18px}
+  .hero-stats div span{font-size:18px}
+  .foot-top{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .foot-bottom{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="annbar">
+  <div class="wrap">
+    <span class="tag">本周更新</span>
+    <span class="ticker">新增 <b>《雾港来信》第 9 集</b>、<b>《三分钟厨房》秋冬 6 期</b>，幕后花絮 <b>《片场十分钟·棚拍光位》</b> 已上线；<b>妺被藻</b> 2026 年度作品索引同步刷新。</span>
+    <a class="ann-link" href="#updates">查看更新清单 →</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="妺被藻 首页">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="11" fill="url(#bg1)"/>
+        <path d="M12 26.5V14.2l8 6.1 8-6.1v12.3" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="20" cy="30.4" r="2" fill="#ffc93c"/>
+        <defs>
+          <linearGradient id="bg1" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#5a6bf0"/><stop offset="1" stop-color="#2a3160"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span class="name">妺被藻<small>VIDEO WORKS</small></span>
+    </a>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview">品牌概览</a>
+      <a href="#featured">代表作品</a>
+      <a href="#updates">最新更新</a>
+      <a href="#channels">内容频道</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">观众评论</a>
+    </nav>
+
+    <div class="head-tools">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6" stroke-linecap="round"/></svg>
+        <input id="searchInput" type="search" placeholder="搜作品 / 花絮 / 类型" aria-label="站内搜索作品、花絮或类型">
+        <button id="searchBtn" type="button">查找</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero-copy">
+      <span class="eyebrow"><i></i>短剧 · 生活短片 · 幕后记录</span>
+      <h1>妺被藻<span class="dot">。</span></h1>
+      <p class="hero-sub">一个以 <b>短剧叙事</b> 与 <b>生活观察短片</b> 为核心的内容品牌，作品在 8—15 分钟的单集体量里处理日常情绪与轻悬疑线索。这里收录其 <b>代表作品</b>、<b>更新节奏</b>、<b>幕后花絮</b> 与 <b>创作方法</b>，方便你按类型与篇幅挑选起点。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#featured">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z"/></svg>
+          从代表作品开始
+        </a>
+        <a class="btn-line" href="#updates">查看本周更新</a>
+      </div>
+      <div class="hero-stats">
+        <div><span>46</span><em>已上线短剧集</em></div>
+        <div><span>3</span><em>在更系列</em></div>
+        <div><span>128</span><em>幕后花絮条目</em></div>
+        <div><span>周更</span><em>更新节奏</em></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="frame">
+        <svg viewBox="0 0 420 400" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3a4bd6" stop-opacity=".0"/>
+              <stop offset="1" stop-color="#1b2140" stop-opacity=".55"/>
+            </linearGradient>
+            <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffc93c" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#ffc93c" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect width="420" height="400" fill="none"/>
+          <g opacity=".28" stroke="#fff" stroke-width="1">
+            <circle cx="330" cy="80" r="60" fill="none"/>
+            <circle cx="330" cy="80" r="92" fill="none" stroke-dasharray="3 7"/>
+            <circle cx="90" cy="320" r="74" fill="none" stroke-dasharray="2 8"/>
+          </g>
+          <!-- 胶片条 -->
+          <g transform="translate(46 70)">
+            <rect x="0" y="0" width="300" height="180" rx="10" fill="#0f1428" opacity=".55"/>
+            <g fill="#20284a">
+              <rect x="12" y="14" width="276" height="26" rx="4"/>
+              <rect x="12" y="140" width="276" height="26" rx="4"/>
+            </g>
+            <g fill="#5a6bf0" opacity=".85">
+              <rect x="20" y="22" width="14" height="10" rx="2"/><rect x="46" y="22" width="14" height="10" rx="2"/>
+              <rect x="72" y="22" width="14" height="10" rx="2"/><rect x="98" y="22" width="14" height="10" rx="2"/>
+              <rect x="124" y="22" width="14" height="10" rx="2"/><rect x="150" y="22" width="14" height="10" rx="2"/>
+              <rect x="176" y="22" width="14" height="10" rx="2"/><rect x="202" y="22" width="14" height="10" rx="2"/>
+              <rect x="228" y="22" width="14" height="10" rx="2"/><rect x="254" y="22" width="14" height="10" rx="2"/>
+              <rect x="20" y="148" width="14" height="10" rx="2"/><rect x="46" y="148" width="14" height="10" rx="2"/>
+              <rect x="72" y="148" width="14" height="10" rx="2"/><rect x="98" y="148" width="14" height="10" rx="2"/>
+              <rect x="124" y="148" width="14" height="10" rx="2"/><rect x="150" y="148" width="14" height="10" rx="2"/>
+              <rect x="176" y="148" width="14" height="10" rx="2"/><rect x="202" y="148" width="14" height="10" rx="2"/>
+              <rect x="228" y="148" width="14" height="10" rx="2"/><rect x="254" y="148" width="14" height="10" rx="2"/>
+            </g>
+            <rect x="30" y="52" width="240" height="76" rx="6" fill="#111735" stroke="#3a4bd6" stroke-opacity=".7"/>
+            <path d="M96 90l22-14v28l-22-14z" fill="#ffc93c"/>
+            <rect x="132" y="72" width="112" height="6" rx="3" fill="#3d4a86"/>
+            <rect x="132" y="86" width="88" height="6" rx="3" fill="#2c3766"/>
+            <rect x="132" y="100" width="64" height="6" rx="3" fill="#2c3766"/>
+          </g>
+          <path d="M-20 340 L200 190 L250 400 L-40 400 Z" fill="url(#beam)" opacity=".35"/>
+          <rect width="420" height="400" fill="url(#sky)"/>
+        </svg>
+      </div>
+      <div class="float-card fc1">
+        <b>《雾港来信》</b>
+        <span class="mini">轻悬疑短剧 · 更新至第 9 集</span>
+        <span class="pill">本周热度 9.2</span>
+      </div>
+      <div class="float-card fc2">
+        <b>《三分钟厨房》秋冬篇</b>
+        <span class="mini">生活短片 · 每集 3 分钟</span>
+        <span class="pill">已上线 6 期</span>
+      </div>
+      <div class="float-card fc3">
+        <b>幕后花絮 · 棚拍光位</b>
+        <span class="mini">片场十分钟 第 14 期</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 主体三栏 -->
+<div class="container">
+  <div class="layout">
+
+    <!-- 左频道索引 -->
+    <aside class="chan" id="channels" aria-label="内容频道索引">
+      <h2>内容频道</h2>
+      <ul>
+        <li><a href="#featured">轻悬疑短剧<span class="n">12</span></a></li>
+        <li><a href="#featured">都市生活短片<span class="n">9</span></a></li>
+        <li><a href="#featured">三分钟厨房<span class="n">8</span></a></li>
+        <li><a href="#featured">通勤独白<span class="n">6</span></a></li>
+        <li><a href="#featured">旧物修复记<span class="n">5</span></a></li>
+        <li><a href="#featured">校园群像<span class="n">4</span></a></li>
+        <li><a href="#updates">幕后花絮<span class="n">128</span></a></li>
+        <li><a href="#deep">创作手记<span class="n">31</span></a></li>
+        <li><a href="#guide">入门观看路径<span class="n">5</span></a></li>
+        <li><a href="#rank">本周榜单<span class="n">10</span></a></li>
+      </ul>
+      <div class="chan-foot">本索引按内容类型归类，点击可跳转至对应板块；带数字为该频道现有条目数。</div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main">
+
+      <!-- 1 概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>妺被藻作品领域概览</h2>
+          <p class="lead">先弄清楚这个品牌到底做什么内容、分哪几个方向。</p>
+        </div>
+        <div class="overview-grid">
+          <div class="prose">
+            <p><span class="kw">妺被藻</span> 的作品集中在 8—15 分钟的单集短剧与 3—6 分钟的生活短片两条线上。短剧一侧偏向 <b>轻悬疑</b> 与 <b>都市关系</b>：不设强反转，靠信息差和场景调度推进，代表系列是《雾港来信》《楼下那盏灯》。生活短片一侧更接近观察式记录，《三分钟厨房》《通勤独白》《旧物修复记》都在处理“日常里被忽略的一小段时间”。</p>
+            <p>除正片外，品牌长期更新 <b>幕后花絮</b> 与 <b>创作手记</b>：前者以《片场十分钟》系列记录布光、收音、走位；后者以文字与分镜草图解释某一场戏为什么这样拍。对刚开始接触的观众，建议先看一部完整短剧建立叙事预期，再回看同集花絮，理解镜头与声音的处理方式。</p>
+            <p>目前值得关注的具体内容包括：在更的《雾港来信》第二季、刚完结的《楼下那盏灯》第一季、秋冬档《三分钟厨房》6 期新内容，以及《片场十分钟》第 14 期“棚拍光位”这类偏技术向的花絮。它们分别对应追剧、轻松观看、学习拍摄三种不同需求。</p>
+          </div>
+          <figure>
+            <img src="https://picsum.photos/seed/mo-bei-zao-overview21/400/300" width="400" height="300" loading="lazy" alt="妺被藻短剧《雾港来信》棚内拍摄现场">
+            <figcaption>《雾港来信》第二季主场景：旧仓库改造的棚内景，靠单侧窗光与反光板完成夜戏氛围。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 2 精选作品 -->
+      <section class="block" id="featured">
+        <div class="block-head">
+          <h2>代表作品精选</h2>
+          <p class="lead">按类型分组，每部标注篇幅、更新状态与具体看点。</p>
+        </div>
+        <div class="card-grid">
+
+          <article class="card" data-search="雾港来信 轻悬疑 短剧 第二季 港口 信件">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/wugang-laixin09/400/300" width="400" height="300" loading="lazy" alt="《雾港来信》第二季港口夜戏画面">
+              <span class="type">轻悬疑短剧</span>
+            </div>
+            <div class="body">
+              <h3>《雾港来信》第二季</h3>
+              <p class="desc">以一座逐渐停用的旧港口为舞台，每集通过一封来历不明的信件推进线索。第二季把叙事重心从“谁写的”转向“为什么现在寄出”，人物动机更具体。</p>
+              <div class="tags"><span>信件线索</span><span>港口实景</span><span>群像</span></div>
+              <div class="meta"><span>更新至第 9 集</span><span class="heat">热度 9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="楼下那盏灯 都市 关系 短剧 完结 邻里">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/louxia-nazhandeng04/400/300" width="400" height="300" loading="lazy" alt="《楼下那盏灯》都市夜街场景">
+              <span class="type">都市关系短剧</span>
+            </div>
+            <div class="body">
+              <h3>《楼下那盏灯》第一季</h3>
+              <p class="desc">六集完结，围绕一栋老居民楼的夜班值守展开。每集聚焦一位住户的深夜片段，靠对白密度而非事件强度撑起情绪，适合一次看完。</p>
+              <div class="tags"><span>邻里关系</span><span>夜戏</span><span>单元结构</span></div>
+              <div class="meta"><span>全 6 集已完结</span><span class="score">评分 8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="三分钟厨房 生活短片 料理 秋冬 快手菜">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/sanfenzhong-chufang12/400/300" width="400" height="300" loading="lazy" alt="《三分钟厨房》秋冬篇灶台特写">
+              <span class="type">生活短片</span>
+            </div>
+            <div class="body">
+              <h3>《三分钟厨房》秋冬篇</h3>
+              <p class="desc">每集只用三种主料、一口锅完成一道家常菜，镜头固定在灶台与手部特写之间切换。秋冬篇新增“剩菜改造”环节，实操性比第一季更强。</p>
+              <div class="tags"><span>快手菜</span><span>固定机位</span><span>剩菜改造</span></div>
+              <div class="meta"><span>已上线 6 期</span><span class="heat">收藏 1.4 万</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="通勤独白 生活短片 地铁 独白 城市">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/tongqin-dubai07/400/300" width="400" height="300" loading="lazy" alt="《通勤独白》地铁车厢内景">
+              <span class="type">观察式短片</span>
+            </div>
+            <div class="body">
+              <h3>《通勤独白》</h3>
+              <p class="desc">全程在地铁与公交上拍摄，画面几乎不剪，靠画外独白组织内容。每一集对应一个具体时段：早高峰、末班车、换乘通道的十分钟。</p>
+              <div class="tags"><span>一镜到底</span><span>画外音</span><span>城市观察</span></div>
+              <div class="meta"><span>已上线 6 集</span><span class="score">评分 8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="旧物修复记 生活短片 修复 老物件 手作">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/jiuwu-xiufuji18/400/300" width="400" height="300" loading="lazy" alt="《旧物修复记》工作台上的老式收音机">
+              <span class="type">手作记录</span>
+            </div>
+            <div class="body">
+              <h3>《旧物修复记》</h3>
+              <p class="desc">每集修复一件具体旧物：老式收音机、铁皮饼干盒、掉漆的木质相框。重点不在翻新结果，而在拆解过程中发现的修补痕迹与使用习惯。</p>
+              <div class="tags"><span>拆解过程</span><span>工具特写</span><span>物件故事</span></div>
+              <div class="meta"><span>已上线 5 集</span><span class="heat">热度 7.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="片场十分钟 幕后花絮 布光 收音 走位">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/pianchang-shifenzhong14/400/300" width="400" height="300" loading="lazy" alt="《片场十分钟》棚拍布光现场">
+              <span class="type">幕后花絮</span>
+            </div>
+            <div class="body">
+              <h3>《片场十分钟》第 14 期</h3>
+              <p class="desc">本期讲棚拍光位：如何用一盏主灯加两块反光板，在有限层高里做出窗外自然光的错觉，含现场灯位示意图与实拍对比。</p>
+              <div class="tags"><span>布光示意</span><span>实拍对比</span><span>低成本方案</span></div>
+              <div class="meta"><span>11 月 26 日更新</span><span class="heat">热度 8.1</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="noresult" id="noResult">没有匹配的作品或条目，试试“雾港”“厨房”“花絮”“通勤”等关键词。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2>最新更新与在更动态</h2>
+          <p class="lead">正片、花絮、手记三条线的更新节奏。</p>
+        </div>
+        <ul class="updates">
+          <li><span class="time">11-28</span><span class="txt"><b>《雾港来信》第二季 第 9 集</b> 上线<em>本集解释第 3 封信的投递时间差</em></span></li>
+          <li><span class="time">11-27</span><span class="txt"><b>《三分钟厨房》秋冬篇 第 6 期</b> 上线<em>主题为剩米饭的三种改造</em></span></li>
+          <li><span class="time">11-26</span><span class="txt"><b>《片场十分钟》第 14 期</b> 更新<em>棚拍光位与反光板摆位</em></span></li>
+          <li><span class="time">11-25</span><span class="txt"><b>创作手记 · 第 31 篇</b> 发布<em>拆解《楼下那盏灯》第 5 集的夜戏收音</em></span></li>
+          <li><span class="time">11-24</span><span class="txt"><b>《通勤独白》第 6 集</b> 上线<em>拍摄地点为末班车换乘通道</em></span></li>
+          <li><span class="time">11-23</span><span class="txt"><b>《旧物修复记》第 5 集</b> 上线<em>修复对象是 1980 年代铁皮饼干盒</em></span></li>
+          <li><span class="time">11-22</span><span class="txt"><b>《雾港来信》第二季 第 8 集</b> 上线<em>新增角色“值夜人”首次登场</em></span></li>
+          <li><span class="time">11-21</span><span class="txt"><b>幕后花絮 · 港口实景夜拍</b> 更新<em>记录外景补光与潮汐时间配合</em></span></li>
+          <li><span class="time">11-20</span><span class="txt"><b>《三分钟厨房》秋冬篇 第 5 期</b> 上线<em>一口锅完成番茄炖菜</em></span></li>
+          <li><span class="time">11-19</span><span class="txt"><b>创作手记 · 第 30 篇</b> 发布<em>谈短剧单集体量为什么定在 12 分钟</em></span></li>
+          <li><span class="time">11-18</span><span class="txt"><b>《楼下那盏灯》第一季 全 6 集</b> 完结<em>片尾附加 4 分钟幕后彩蛋</em></span></li>
+          <li><span class="time">11-17</span><span class="txt"><b>年度作品索引</b> 刷新<em>新增按类型与篇幅两种检索方式</em></span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="cats">
+        <div class="block-head">
+          <h2>按类型进入</h2>
+          <p class="lead">八个常用分类，对应不同的观看需求。</p>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="#featured">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M9 10l5 2-5 2z" fill="currentColor" stroke="none"/></svg>
+            <b>轻悬疑短剧</b><span>信件、旧港、时间差线索</span><em>12 部</em>
+          </a>
+          <a class="cat" href="#featured">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 20V9l6-4 6 4v11"/><path d="M15 20V12h6v8"/></svg>
+            <b>都市关系</b><span>邻里、夜班、单元结构</span><em>9 部</em>
+          </a>
+          <a class="cat" href="#featured">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 10h14v9H5z"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+            <b>三分钟厨房</b><span>快手菜、剩菜改造</span><em>8 部</em>
+          </a>
+          <a class="cat" href="#featured">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 17c4-1 6-3 8-6s4-5 8-5"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="7" r="2"/></svg>
+            <b>通勤独白</b><span>地铁、末班车、画外音</span><em>6 部</em>
+          </a>
+          <a class="cat" href="#featured">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4l6 6-9 9H5v-6z"/><path d="M12 6l6 6"/></svg>
+            <b>旧物修复记</b><span>拆解、工具、物件故事</span><em>5 部</em>
+          </a>
+          <a class="cat" href="#featured">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M3 20c0-3 2.7-5 6-5s6 2 6 5"/><path d="M15.5 20c0-2 1.2-3.6 3.5-4"/></svg>
+            <b>校园群像</b><span>课堂、社团、毕业季</span><em>4 部</em>
+          </a>
+          <a class="cat" href="#updates">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M8 6v12"/></svg>
+            <b>幕后花絮</b><span>布光、收音、走位</span><em>128 条</em>
+          </a>
+          <a class="cat" href="#deep">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h11l4 4v12H5z"/><path d="M9 9h7M9 13h7M9 17h4"/></svg>
+            <b>创作手记</b><span>分镜、剧本、剪辑取舍</span><em>31 篇</em>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block deep" id="deep">
+        <div class="block-head">
+          <h2>深度解析：短剧与生活短片两种拍法</h2>
+          <p class="lead">同一品牌下，两类内容的叙事目标与观看方式并不相同。</p>
+        </div>
+
+        <h3>一、单集体量决定了叙事能承载多少信息</h3>
+        <p><span class="kw">妺被藻</span> 的短剧单集普遍在 12 分钟上下，这个长度意味着每集只能推进一个核心信息。以《雾港来信》第二季为例，第 8 集只做了一件事：让“值夜人”这个角色出现并留下一个动作疑点，其余时间用于建立场景与人物关系。观众如果按长剧习惯期待每集都有推进，容易觉得慢；反过来，把它当作“一集一个线索碎片”来看，节奏是清楚的。</p>
+        <p>生活短片的体量更短，3—6 分钟内通常只保留一个动作或一段独白。《三分钟厨房》把流程压到三步，《通勤独白》则几乎不剪画面。这类内容的评价标准不是“信息量”，而是“是否准确还原了那个具体时刻的质感”。</p>
+
+        <h3>二、两类内容的具体差异</h3>
+        <div class="compare">
+          <div class="col">
+            <h4>轻悬疑短剧</h4>
+            <ul>
+              <li>核心是信息差：观众知道多少、角色知道多少</li>
+              <li>场景数量多，靠转场建立时间跨度</li>
+              <li>对白承担线索功能，语速偏慢</li>
+              <li>适合连续观看，中断后需要回忆前情</li>
+            </ul>
+          </div>
+          <div class="col alt">
+            <h4>生活观察短片</h4>
+            <ul>
+              <li>核心是质感还原：光线、声音、手部动作</li>
+              <li>场景单一，机位固定或极少移动</li>
+              <li>对白少，画外音或环境声为主</li>
+              <li>适合零散观看，任意一集都能独立成立</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>三、判断一部值不值得投入时间的几个维度</h3>
+        <ul>
+          <li><b>看更新状态</b>：在更系列（如《雾港来信》第二季）适合能接受周更节奏的观众；已完结的《楼下那盏灯》更适合一次看完。</li>
+          <li><b>看单集时长</b>：12 分钟以上偏叙事，3—6 分钟偏观察，按可用时间选择。</li>
+          <li><b>看花絮密度</b>：花絮条目多的系列，通常意味着拍摄上有可讨论的技术细节，适合对制作过程感兴趣的人。</li>
+          <li><b>看同系列前作评价</b>：第二季与第一季在人物关系上有关联，先看第一季能减少理解成本。</li>
+        </ul>
+
+        <h3>四、幕后内容为什么值得单独看</h3>
+        <p>《片场十分钟》这类花絮并非宣传物料，而是把具体技术选择摊开讲。第 14 期讲棚拍光位时，直接给出灯位示意图与实拍对比，观众能看到同一场戏在两种打光下的差异。对想自己拍短片的人，这类内容比正片更有参考价值；对普通观众，它也能解释某些画面为什么看起来“像真的”。</p>
+      </section>
+
+      <!-- 6 观看路径 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>观看路径：从哪一部开始</h2>
+          <p class="lead">按时间预算与兴趣方向给出四步顺序。</p>
+        </div>
+        <ol class="steps">
+          <li><b>先用一集生活短片建立预期</b><span>推荐《三分钟厨房》秋冬篇任一期，3 分钟了解镜头语言与节奏，成本最低。</span></li>
+          <li><b>再进入一部完结短剧</b><span>《楼下那盏灯》全 6 集，单元结构、每集独立，适合验证自己是否适应这类叙事密度。</span></li>
+          <li><b>追在更系列要接受周更</b><span>《雾港来信》第二季更新至第 9 集，建议先补第一季，否则人物关系会出现断层。</span></li>
+          <li><b>最后回看幕后与手记</b><span>看完正片再读《片场十分钟》与创作手记，技术细节才有对应的画面可参照。</span></li>
+        </ol>
+        <p class="prose" style="margin-top:16px">比较两个系列时，建议用同一维度：单集信息密度、场景数量、对白占比。若更在意情绪停留时间，选生活短片；若更在意线索解开的过程，选轻悬疑短剧。不要用“哪部更好看”这种笼统标准，两类内容的目标本来就不同。</p>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block faq" id="faq">
+        <div class="block-head">
+          <h2>常见问答</h2>
+          <p class="lead">关于更新节奏、类型差异与入门选择的六个问题。</p>
+        </div>
+
+        <details>
+          <summary>《雾港来信》第二季一般多久更新一集？</summary>
+          <div class="ans">目前保持 <b>每周一集</b> 的节奏，通常在周五或周六上线，单集 12—14 分钟。遇到外景夜拍需要等潮汐时间的情况，会提前在公告条说明顺延。</div>
+        </details>
+        <details>
+          <summary>轻悬疑短剧和都市关系短剧有什么区别？</summary>
+          <div class="ans">轻悬疑靠 <b>信息差</b> 推进，观众需要记住前几集留下的线索；都市关系更依赖 <b>人物之间的对话密度</b>，单集可以独立成立。《雾港来信》属于前者，《楼下那盏灯》属于后者。</div>
+        </details>
+        <details>
+          <summary>第一次接触妺被藻，从哪一部开始看比较好？</summary>
+          <div class="ans">如果只想花几分钟试试，先看《三分钟厨房》秋冬篇任意一期；如果打算认真追一部，从已完结的《楼下那盏灯》开始，6 集看完再决定是否进入在更的《雾港来信》第二季。</div>
+        </details>
+        <details>
+          <summary>生活短片和幕后花絮需要按顺序看吗？</summary>
+          <div class="ans">不需要。生活短片每集独立，《旧物修复记》《通勤独白》都可以跳着看。幕后花絮按主题组织，<b>《片场十分钟》</b> 每期讲一个具体技术点，直接挑感兴趣的标题即可。</div>
+        </details>
+        <details>
+          <summary>短剧的评判标准通常看哪些方面？</summary>
+          <div class="ans">主要看三点：<b>单集信息是否集中</b>（有没有塞进过多线索）、<b>转场是否交代清楚时间跨度</b>、<b>对白是否承担线索功能而非单纯抒情</b>。这三点比画面精致程度更影响观看体验。</div>
+        </details>
+        <details>
+          <summary>《片场十分钟》里的布光方法适合低成本拍摄吗？</summary>
+          <div class="ans">第 14 期讲的就是一盏主灯加两块反光板的方案，不依赖大型灯具，层高有限的室内也能用。花絮里给出了灯位示意与实拍对比，可以直接照搬调整。</div>
+        </details>
+      </section>
+
+      <!-- 8 评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>观众评论</h2>
+          <p class="lead">围绕具体条目与类型的真实反馈，含中性评价。</p>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="who"><span class="av" style="background:#5a6bf0">林</span><b>林间有雾</b><em>11-28</em></div><p>《雾港来信》第 9 集把第 3 封信的时间差解释清楚了，前面几集觉得拖的地方现在能对上。</p><span class="ref">雾港来信</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#e8534f">阿</span><b>阿澈不吃香菜</b><em>11-27</em></div><p>三分钟厨房秋冬篇第 6 期的剩米饭改造真实用，晚上照着做了一遍，火候比想象中好控制。</p><span class="ref">三分钟厨房</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#178f7d">慢</span><b>慢半拍的人</b><em>11-27</em></div><p>《楼下那盏灯》第 5 集的夜戏收音很干净，但我觉得对白稍微多了点，安静一会儿会更有味道。</p><span class="ref">楼下那盏灯</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#b8862b">周</span><b>周末补片</b><em>11-26</em></div><p>片场十分钟第 14 期的灯位示意图是这期最有用的部分，反光板角度那段我截了图。</p><span class="ref">片场十分钟</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#5a6bf0">柚</span><b>柚子汽水</b><em>11-26</em></div><p>通勤独白第 6 集拍末班车换乘通道，画面几乎没剪，但看着不闷，环境声处理得好。</p><span class="ref">通勤独白</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#e8534f">小</span><b>小满未满</b><em>11-25</em></div><p>旧物修复记第 5 集的铁皮饼干盒，拆开发现里面有两层补丁，这种细节比翻新结果有意思。</p><span class="ref">旧物修复记</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#178f7d">南</span><b>南墙不撞</b><em>11-25</em></div><p>创作手记第 30 篇讲 12 分钟体量的取舍，看完再回去看短剧，确实能感觉到每集只推一件事。</p><span class="ref">创作手记</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#b8862b">老</span><b>老周看片</b><em>11-24</em></div><p>《楼下那盏灯》整体不错，但第 3 集和第 4 集的人物关系交代得有点急，需要回看才理清。</p><span class="ref">楼下那盏灯</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#5a6bf0">停</span><b>停云</b><em>11-24</em></div><p>雾港第二季第 8 集值夜人登场那段，动作疑点留得很克制，没有硬塞解释，好评。</p><span class="ref">雾港来信</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#e8534f">米</span><b>米粒儿</b><em>11-23</em></div><p>三分钟厨房的固定机位我很喜欢，不用跟着镜头晃，做饭的时候当背景音也合适。</p><span class="ref">三分钟厨房</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#178f7d">青</span><b>青柠不酸</b><em>11-23</em></div><p>通勤独白第 4 集的画外音语速偏快，我调了 0.9 倍速才跟上，这点可以再慢一点。</p><span class="ref">通勤独白</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#b8862b">拍</span><b>拍片小陈</b><em>11-22</em></div><p>自己也在拍短片，片场十分钟的棚拍光位这期基本可以照着搭，成本压得很低。</p><span class="ref">片场十分钟</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#5a6bf0">三</span><b>三三得九</b><em>11-22</em></div><p>旧物修复记节奏偏慢，但我就是喜欢看拆解过程，工具特写那段特别解压。</p><span class="ref">旧物修复记</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#e8534f">江</span><b>江边散步</b><em>11-21</em></div><p>港口实景夜拍那期花絮，讲潮汐时间和补光的配合，比正片还让我好奇。</p><span class="ref">幕后花絮</span></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#178f7d">一</span><b>一只咸鱼</b><em>11-21</em></div><p>《楼下那盏灯》片尾彩蛋 4 分钟值得留着看，补了一个前面没讲完的细节。</p><span class="ref">楼下那盏灯</span></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>相关资讯</h2>
+          <p class="lead">近期条目上线、类型变化与社区讨论焦点。</p>
+        </div>
+        <div class="news">
+          <article>
+            <img src="https://picsum.photos/seed/news-wugang-s2-09/600/400" width="600" height="400" loading="lazy" alt="《雾港来信》第二季第 9 集上线资讯配图">
+            <div class="nbody">
+              <h3>《雾港来信》第二季第 9 集上线</h3>
+              <span class="date">2026-11-28</span>
+              <p class="sum">本集集中解释第 3 封信的投递时间差，值夜人角色动机进一步明确。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/news-chufang-qiudong06/600/400" width="600" height="400" loading="lazy" alt="《三分钟厨房》秋冬篇第 6 期资讯配图">
+            <div class="nbody">
+              <h3>《三分钟厨房》秋冬篇完结 6 期</h3>
+              <span class="date">2026-11-27</span>
+              <p class="sum">本期以剩米饭三种改造收尾，系列下一季计划加入“一人食”固定环节。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/news-pianchang-14/600/400" width="600" height="400" loading="lazy" alt="《片场十分钟》第 14 期棚拍光位资讯配图">
+            <div class="nbody">
+              <h3>《片场十分钟》第 14 期讲棚拍光位</h3>
+              <span class="date">2026-11-26</span>
+              <p class="sum">给出单主灯加两块反光板的低成本方案，附灯位示意图与实拍对比。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/news-louxia-finale/600/400" width="600" height="400" loading="lazy" alt="《楼下那盏灯》第一季完结资讯配图">
+            <div class="nbody">
+              <h3>《楼下那盏灯》第一季全 6 集完结</h3>
+              <span class="date">2026-11-18</span>
+              <p class="sum">片尾附加 4 分钟幕后彩蛋，补完第 5 集未交代的住户背景。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/news-shouji-30/600/400" width="600" height="400" loading="lazy" alt="创作手记第 30 篇关于单集体量的配图">
+            <div class="nbody">
+              <h3>创作手记第 30 篇：单集体量为什么定 12 分钟</h3>
+              <span class="date">2026-11-19</span>
+              <p class="sum">从观众注意力与制作周期两个角度解释体量选择，附两版剪辑对比。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/news-suoyin-2026/600/400" width="600" height="400" loading="lazy" alt="妺被藻年度作品索引刷新资讯配图">
+            <div class="nbody">
+              <h3>年度作品索引刷新 新增篇幅检索</h3>
+              <span class="date">2026-11-17</span>
+              <p class="sum">除按类型分类外，新增按单集时长筛选，3 分钟、6 分钟、12 分钟三档。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="reco">
+        <div class="block-head">
+          <h2>延伸方向与相关推荐</h2>
+          <p class="lead">与热门作品不同的角度：技术、方法、类型延伸。</p>
+        </div>
+        <div class="reco">
+          <a href="#deep">短剧单集信息密度 <i>方法</i></a>
+          <a href="#updates">棚拍光位示意 <i>技术</i></a>
+          <a href="#featured">夜戏收音处理 <i>技术</i></a>
+          <a href="#guide">12 分钟体量取舍 <i>方法</i></a>
+          <a href="#featured">旧物拆解镜头语言 <i>类型</i></a>
+          <a href="#comments">画外音语速设置 <i>讨论</i></a>
+          <a href="#news">一人食固定环节 <i>新方向</i></a>
+          <a href="#featured">单元剧人物交代节奏 <i>方法</i></a>
+        </div>
+      </section>
+
+      <!-- 11 榜单 -->
+      <section class="block" id="rank">
+        <div class="block-head">
+          <h2>本周条目热度榜</h2>
+          <p class="lead">按 11 月 22 日至 28 日的观看与收藏综合排序。</p>
+        </div>
+        <ol class="rank">
+          <li><span class="no">1</span><span class="rt"><b>《雾港来信》第二季 第 9 集</b><span>轻悬疑短剧 · 11-28 上线</span></span><span class="bar"><i style="width:96%"></i></span></li>
+          <li><span class="no">2</span><span class="rt"><b>《三分钟厨房》秋冬篇 第 6 期</b><span>生活短片 · 剩米饭改造</span></span><span class="bar"><i style="width:88%"></i></span></li>
+          <li><span class="no">3</span><span class="rt"><b>《片场十分钟》第 14 期</b><span>幕后花絮 · 棚拍光位</span></span><span class="bar"><i style="width:81%"></i></span></li>
+          <li><span class="no">4</span><span class="rt"><b>《楼下那盏灯》第 5 集</b><span>都市关系 · 夜戏收音</span></span><span class="bar"><i style="width:74%"></i></span></li>
+          <li><span class="no">5</span><span class="rt"><b>《通勤独白》第 6 集</b><span>观察式短片 · 末班车</span></span><span class="bar"><i style="width:66%"></i></span></li>
+          <li><span class="no">6</span><span class="rt"><b>创作手记 第 31 篇</b><span>创作手记 · 夜戏收音拆解</span></span><span class="bar"><i style="width:58%"></i></span></li>
+          <li><span class="no">7</span><span class="rt"><b>《旧物修复记》第 5 集</b><span>手作记录 · 铁皮饼干盒</span></span><span class="bar"><i style="width:49%"></i></span></li>
+          <li><span class="no">8</span><span class="rt"><b>港口实景夜拍花絮</b><span>幕后花絮 · 潮汐与补光</span></span><span class="bar"><i style="width:41%"></i></span></li>
+        </ol>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="side">
+      <div class="side-card">
+        <h3>在更系列</h3>
+        <ul class="side-list">
+          <li><a href="#featured">《雾港来信》第二季<span class="t">第 9 集</span></a></li>
+          <li><a href="#featured">《三分钟厨房》秋冬篇<span class="t">6 期完结</span></a></li>
+          <li><a href="#featured">《片场十分钟》<span class="t">第 14 期</span></a></li>
+          <li><a href="#news">创作手记<span class="t">第 31 篇</span></a></li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <h3>热门标签</h3>
+        <div class="side-tags">
+          <a href="#featured">信件线索</a>
+          <a href="#featured">快手菜</a>
+          <a href="#featured">一镜到底</a>
+          <a href="#featured">布光示意</a>
+          <a href="#featured">旧物拆解</a>
+          <a href="#featured">单元结构</a>
+          <a href="#deep">信息密度</a>
+          <a href="#deep">夜戏收音</a>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <h3>近期条目时间线</h3>
+        <ul class="side-list">
+          <li><a href="#updates">11-28 雾港第 9 集<span class="t">正片</span></a></li>
+          <li><a href="#updates">11-27 厨房第 6 期<span class="t">正片</span></a></li>
+          <li><a href="#updates">11-26 片场第 14 期<span class="t">花絮</span></a></li>
+          <li><a href="#updates">11-25 手记第 31 篇<span class="t">手记</span></a></li>
+          <li><a href="#updates">11-24 通勤第 6 集<span class="t">正片</span></a></li>
+        </ul>
+      </div>
+
+      <div class="side-card side-cta">
+        <h3>追更提醒</h3>
+        <p>订阅后在《雾港来信》更新当天收到提示，同时附带当集花絮与手记入口。</p>
+        <a class="btn-line" href="#updates">查看更新清单</a>
+      </div>
+
+      <div class="side-card">
+        <h3>条目数说明</h3>
+        <p class="side-note">频道数字为该类型已上线条目数，含正片与独立花絮；同一系列的多集不重复计入类型总数。</p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="footer">
+  <div class="container">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg class="mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="11" fill="#3a4bd6"/>
+            <path d="M12 26.5V14.2l8 6.1 8-6.1v12.3" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="20" cy="30.4" r="2" fill="#ffc93c"/>
+          </svg>
+          <span class="name">妺被藻<small>VIDEO WORKS</small></span>
+        </div>
+        <p>以短剧与生活观察短片为主的视频创作品牌，作品附带幕后花絮与创作手记，记录每一次具体的拍摄选择。</p>
+      </div>
+      <div class="foot-col">
+        <h4>作品</h4>
+        <ul>
+          <li><a href="#featured">轻悬疑短剧</a></li>
+          <li><a href="#featured">都市关系</a></li>
+          <li><a href="#featured">三分钟厨房</a></li>
+          <li><a href="#featured">通勤独白</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>幕后</h4>
+        <ul>
+          <li><a href="#updates">片场十分钟</a></li>
+          <li><a href="#deep">创作手记</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#rank">本周榜单</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#guide">观看路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comments">观众评论</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="legal">
+        <p>页面所载作品名称、更新状态与热度数据为示例内容，用于说明内容组织方式；作品版权归创作方所有。</p>
+        <p>© 2026 妺被藻视频作品索引 · 内容整理与展示</p>
+      </div>
+      <div>更新节奏：周更 · 最近刷新 2026-11-29</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  if(menuBtn && nav){
+    menuBtn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 1024){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var input = document.getElementById('searchInput');
+  var btn = document.getElementById('searchBtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featured .card'));
+  var noResult = document.getElementById('noResult');
+
+  function doSearch(){
+    var q = (input.value || '').trim().toLowerCase();
+    var hits = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+      var show = !q || text.indexOf(q) !== -1;
+      card.style.display = show ? '' : 'none';
+      if(show) hits++;
+    });
+    if(noResult) noResult.classList.toggle('on', hits === 0);
+    if(q && hits === 0){
+      noResult.textContent = '没有匹配“' + input.value.trim() + '”的作品或条目，试试“雾港”“厨房”“花絮”“通勤”等关键词。';
+    }
+  }
+
+  if(btn){ btn.addEventListener('click', doSearch); }
+  if(input){
+    input.addEventListener('input', doSearch);
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+  }
+})();
+</script>
+</body>
+  </html>
